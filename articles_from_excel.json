@@ -1,0 +1,1077 @@
+[
+  {
+    "code": "CP-ALUMA",
+    "designation": "ALUMINIUM HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-ALUMS",
+    "designation": "ALUMINIUM SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-ANTENA",
+    "designation": "Antenne Hors Usage Trading",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-AUTRECP",
+    "designation": "AUTRES CO-PRODUITS Hors Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BANDCONAC",
+    "designation": "Bande usee du convoyeur acier hors Sonas",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BANDCONTX",
+    "designation": "Bande usee du convoyeur textile hors Son",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BANDCONV",
+    "designation": "BANDE USEE DU CONVOYEUR Hors Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BANDCONVS",
+    "designation": "BANDE USEE DU CONVOYEUR Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BATTERIEA",
+    "designation": "BATTERIES Hors Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BATTERIES",
+    "designation": "BATTERIES Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BOBINEPLATA",
+    "designation": "BOBINES D’ACIER PLAT HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BOBINEPLATS",
+    "designation": "BOBINES D’ACIER PLAT SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BOISA",
+    "designation": "BOIS Hors Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BOISS",
+    "designation": "BOIS Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BRIQUES",
+    "designation": "BRIQUES REFRACTAIRES USAGES SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-BRIQUESA",
+    "designation": "BRIQUES REFRACTAIRES USAGES HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CABELEA",
+    "designation": "CABLES ELECTRIQUES Hors sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CABELECS",
+    "designation": "CABLE D’ELECTRODE SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CABELEHUS",
+    "designation": "CABLES ELECTRIQUES Hors Usage Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CABELES",
+    "designation": "CABLES ELECTRIQUES Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CABLALUMA",
+    "designation": "CABLE ELECTRIQUE ALUMINIUM HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CALAMA",
+    "designation": "CALAMINE Achetée",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CALAMS",
+    "designation": "CALAMINE Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CAOUTHS",
+    "designation": "DECHETS CAOUATCHOC HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CARBUREWS",
+    "designation": "RESIDU CARBURE DE TUNGSTENE SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CARTELECA",
+    "designation": "CARTES ELECTRONIQUES",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CARTEVALORA",
+    "designation": "CARTE VALORISABLE HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CARTONA",
+    "designation": "CARTON Hors Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CARTONS",
+    "designation": "CARTON Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CHARPENTA",
+    "designation": "CHARPENTE HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CHUTELEHS",
+    "designation": "CHUTES D’ELECTRODES HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CHUTELES",
+    "designation": "CHUTES ELECTRODES Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CISS",
+    "designation": "REJETS DU CIS Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CLIMMA",
+    "designation": "Climatiseur Hors Usage Trading",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CLIMMS",
+    "designation": "Climatiseur Hors Usage Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CUBITA",
+    "designation": "CUBITAINER HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CUBITS",
+    "designation": "CUBITAINER SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CUIVBFA",
+    "designation": "CUIVRE ISSU DU BROYEUR FER Hors Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CUIVBFS",
+    "designation": "CUIVRE ISSU DU BROYEUR FER Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CUIVJA",
+    "designation": "CUIVRE JAUNE HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CUIVJS",
+    "designation": "CUIVRE JAUNE SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CUIVRA",
+    "designation": "CUIVRE ROUGE HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-CUIVRS",
+    "designation": "CUIVRE ROUGE SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-ENGINA",
+    "designation": "ENGIN VETUST HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-EQUIPHS",
+    "designation": "DECHETS ELECTRIQUES HORS SOANSID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-EQUIPS",
+    "designation": "DECHETS ELECTRIQUES SOANSID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-EQUIPVETHS",
+    "designation": "EQUIPMENT VETUST HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-GALETS",
+    "designation": "GALET ALLIAGE FONTE TUNGSTENE",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-IN304HS",
+    "designation": "INOX 304 HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-IN304S",
+    "designation": "INOX 304 SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-IN316HS",
+    "designation": "INOX 316 HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-INTERCA",
+    "designation": "INTERCALAIRE ACHETEE",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-JUMPERA",
+    "designation": "Jumper Acheté",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-LINGOTS",
+    "designation": "LINGOTIERES USEES Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-MADRIA",
+    "designation": "MADRILLE ACHETEE",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-MOTEURS",
+    "designation": "MOTEURS Eléctriques Vétusts Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-MOTVETUSS",
+    "designation": "MOTEURS ELECTRIQUES VETUSTS TRADING",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-NONFHS",
+    "designation": "PRODUIT NON-FERREUX HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-PLASTA",
+    "designation": "PLASTIQUE Hors Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-PLASTS",
+    "designation": "PLASTIQUE Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-PLOMBA",
+    "designation": "PLOMB",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-PNEUA",
+    "designation": "PNEU USE HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-PNEUS",
+    "designation": "PNEU USE SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-POUSSACHS",
+    "designation": "POUSSIERES ACIERIE HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-POUSSACS",
+    "designation": "POUSSIERE ACIERIE Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-RADIACUS",
+    "designation": "RADIATEUR EN CUIVRE SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-RAILSS",
+    "designation": "RAILS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-RESUSIS",
+    "designation": "RESIDU ULTIME TRI REJET SIS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-SACUSEHS",
+    "designation": "SAC USE",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-SCOBLAS",
+    "designation": "SCORIE BLANCHE Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-SCONOIS",
+    "designation": "SCORIE NOIRE Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-STERILS",
+    "designation": "STERILE DU BROYEUR",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-TOUTVENA",
+    "designation": "TOUT-VENANT HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-TOUTVENS",
+    "designation": "TOUT-VENANT SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-TRSF",
+    "designation": "TRANSFORMATEUR HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-ZALCABS",
+    "designation": "CABLES PLEIN",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-ZELATELS",
+    "designation": "FOURS ATELIER RICHE",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-ZELCHARS",
+    "designation": "CHARPENTE",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-ZELPONTS",
+    "designation": "PONTS ROULANTS",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-ZORBAA",
+    "designation": "ZORBA HORS SONASID",
+    "division": "MS70"
+  },
+  {
+    "code": "CP-ZORBAS",
+    "designation": "ZORBA Sonasid",
+    "division": "MS70"
+  },
+  {
+    "code": "MPABAS",
+    "designation": "RETOUR BILLETTE ACIERIE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPABAS_CCM",
+    "designation": "FERRAILLE RETOUR BILLETTE CCM",
+    "division": "MS70"
+  },
+  {
+    "code": "MPACAL",
+    "designation": "FERRAILLE CALAMINE Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE1I",
+    "designation": "FERRAILLE LEGERE (HMS2) Importee",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE1L",
+    "designation": "FERRAILLE LEGERE (HMS2) Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE1L-CLAIM",
+    "designation": "FERRAILLE LEGERE (HMS2) Locale en Claim",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE1PL",
+    "designation": "FERRAILLE LEGERE (HMS2) COMPACTE LOCALE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE1PLI",
+    "designation": "FERRAILLE ACHETEE PLATINAGE IMPORT",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE2I",
+    "designation": "FERRAILLE CHUTES NEUVES (NS1) Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE2L",
+    "designation": "FERRAILLE CHUTES NEUVES (NS1) Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE314I",
+    "designation": "FERRAILLE FERROVIAIRE (FS1) Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE314L",
+    "designation": "FERRAILLE FERROVIAIRE (FS1) Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE3BL",
+    "designation": "FERRAILLE MASSIVE (HMS1) Bonus Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE3CCL",
+    "designation": "FERRAILLE MASSIVE 100% Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE3CCL-CLAIM",
+    "designation": "FERRAILLE MASSIVE 100% LOCALE EN CLAIM",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE3I",
+    "designation": "FERRAILLE MASSIVE (HMS1) Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE3L",
+    "designation": "FERRAILLE MASSIVE (HMS1) Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE3PL",
+    "designation": "FERRAILLE MASSIVE (HMS1) Locale COMPACTE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE40GI",
+    "designation": "FERRAILLE BROYEE GALVA (E40) Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE40I",
+    "designation": "FERRAILLE BROYEE (E40) Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE40L",
+    "designation": "FERRAILLE BROYEE (33/E40) Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE46II",
+    "designation": "FERRAILLE BROYEE INCINEREE (E46I) Import",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE46TI",
+    "designation": "FERRAILLE INCIN.TROMALISEE (E46T) Import",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE5I",
+    "designation": "TOURNURE ACIER  Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE5MI",
+    "designation": "FERRAILLE TOURNURES Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE5ML",
+    "designation": "FERRAILLE TOURNURES Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE61CNL",
+    "designation": "FERRAILLE ETAMEE Chutes Neuves Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE61I",
+    "designation": "FERRAILLE ETAMEE Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE61L",
+    "designation": "FERRAILLE ETAMEE Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE653I",
+    "designation": "FERRAILLE AUTOMOBILE Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE653L",
+    "designation": "FERRAILLE AUTOMOBILE Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE6I",
+    "designation": "CHUTES NEUVES MINCES COMPRIMEES Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE6L",
+    "designation": "CHUTES NEUVES MINCES COMPRIMEES locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE8I",
+    "designation": "FERRAILLE CHUTES NEUVES MINCES (VRAC) IM",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAE8L",
+    "designation": "FERRAILLE CHUTE NEUVE MINCE LOCALE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAEHRML",
+    "designation": "FERRAILLE MASSIVE Mécanique Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAFAS",
+    "designation": "FERRAILLE RETOUR ACIERIE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAFAS_CCM",
+    "designation": "FERRAILLE TORTAS CCM",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAFAS_EAF",
+    "designation": "FERRAILLE TORTAS EAF",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAFAS_LRF",
+    "designation": "FERRAILLE TORTAS LRF",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAFASI",
+    "designation": "FERRAILLE TORTAS Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAFASL",
+    "designation": "FERRAILLE TORTAS Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAFLS",
+    "designation": "FERRAILLE RETOUR LAMINOIRS",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAFS1",
+    "designation": "FERRAILLE FERROVIARE (FS1)",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAHBII",
+    "designation": "FERRAILLE BRIQ. PREREDUITS HBI Importée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAHBIL",
+    "designation": "FERRAILLE BRIQ. PREREDUITS HBI Locale",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAPIGI",
+    "designation": "FERRAILLE FONTE EN GUEUSE (PIG IRON) Imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPASTERIL",
+    "designation": "FERRAILLE STERILE ACIERIE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPASTERILNET",
+    "designation": "FERRAILLE STERILE ACIERIE NETTOYE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAUTR",
+    "designation": "FERRAILLE AUTRES",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAVBS",
+    "designation": "FERRAILLE BROYEE (33/E40)",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAVS1L",
+    "designation": "FERRAILLE MASSIVE/INTERMED E3",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAVS3",
+    "designation": "FERRAILLE LEGERE (VS3)",
+    "division": "MS70"
+  },
+  {
+    "code": "MPAVS3L",
+    "designation": "FERRAILLE LEGERE (VS3) Local",
+    "division": "MS70"
+  },
+  {
+    "code": "MPBCSE",
+    "designation": "FERR BARRES COURTES & SPIRES ENTREMELLEE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPBE40",
+    "designation": "FERRAILLE BROYEE LOCALE E40",
+    "division": "MS70"
+  },
+  {
+    "code": "MPBE40I",
+    "designation": "FERRAILLE BROYEE IMPORTEE E40",
+    "division": "MS70"
+  },
+  {
+    "code": "MPBIACH",
+    "designation": "FERRAILLE BILLETTE ACHETEE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPBNONFER",
+    "designation": "FERRAILLE NON FERREUX BROYEUR",
+    "division": "MS70"
+  },
+  {
+    "code": "MPBOB",
+    "designation": "FERRAILLE OVER BAND",
+    "division": "MS70"
+  },
+  {
+    "code": "MPBSTERIL",
+    "designation": "FERRAILLE STERILE DU BROYEUR",
+    "division": "MS70"
+  },
+  {
+    "code": "MPCE1L",
+    "designation": "FERRAILLE MASSIVE CISAILLEE LOCAL",
+    "division": "MS70"
+  },
+  {
+    "code": "MPCE1PL",
+    "designation": "FERRAILLE LEGERE HMS2 COMPACTE CISAILLEE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPCE3I",
+    "designation": "FERRAILLE MASSIVE (HMS1) CISAILLEE Imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPCE3L",
+    "designation": "FERRAILLE MASSIVE (HMS1) CISAILLEE Loc",
+    "division": "MS70"
+  },
+  {
+    "code": "MPCE3S",
+    "designation": "FERRAILLE MASSIVE (HMS1) CISAILLEE S",
+    "division": "MS70"
+  },
+  {
+    "code": "MPCE653I",
+    "designation": "FERRAILLE AUTOMOBILE CISAILLE IMPORTEE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPCNONFER",
+    "designation": "FERRAILLE NON FERREUX DE LA CISAILLE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPCOUR1",
+    "designation": "COURONNES SECOND CHOIX",
+    "division": "MS70"
+  },
+  {
+    "code": "MPCOUR2",
+    "designation": "COURONNES SECOND CHOIX 2",
+    "division": "MS70"
+  },
+  {
+    "code": "MPCSTERIL",
+    "designation": "FERRAILLE STERILE DE LA CISAILLE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPLAM15",
+    "designation": "CHUTE PCW",
+    "division": "MS70"
+  },
+  {
+    "code": "MPLAM4",
+    "designation": "FERRAILLES DIVERSES",
+    "division": "MS70"
+  },
+  {
+    "code": "MPLAM6",
+    "designation": "CHUTE DEROULAGE EN BARRE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPLAM7",
+    "designation": "CHUTE FM FIBRE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPLAM9",
+    "designation": "Fil Acier dénudage",
+    "division": "MS70"
+  },
+  {
+    "code": "MPNE1I",
+    "designation": "FERRAILLE LEGERE NETTOYEE Imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPNE3I",
+    "designation": "FERRAILLE FERROVIERE NETTOYEE Imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPNE3L",
+    "designation": "FERRAILLE FERROVIERE NETTOYEE Loc",
+    "division": "MS70"
+  },
+  {
+    "code": "MPNE40I",
+    "designation": "FERRAILLE BROYEE (E40) NETTOYEE Imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPNFCRIB",
+    "designation": "FERRAILLE NON FERREUX CRIBLEE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPNNONFER",
+    "designation": "Non ferreux nettoyeur",
+    "division": "MS70"
+  },
+  {
+    "code": "MPNSTERIL",
+    "designation": "FERRAILLE STERILE NETTOYEE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOBAS",
+    "designation": "RETOUR BILLETTE ACIERIE Oxy",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOE1I",
+    "designation": "FERRAILLE LEGERE (HMS2) Import Oxycoupée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOE1L",
+    "designation": "FERRAILLE LEGERE (HMS2) Locale Oxycoupée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOE2I",
+    "designation": "FERRAILLE CHUTES NEUVES (NS1) Oxycoupé",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOE2L",
+    "designation": "FERRAILLE CHUTES NEUVES (NS1) Loc Oxy",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOE314I",
+    "designation": "FERRAILLE FERROVIAIRE (FS1) Imp Oxy",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOE314L",
+    "designation": "FERRAILLE FERROVIAIRE (FS1) Oxycoupé",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOE3I",
+    "designation": "FERRAILLE MASSIVE (HMS1) Oxycoupé",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOE3L",
+    "designation": "FERRAILLE MASSIVE (HMS1) Locale Oxy",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOE653L",
+    "designation": "FERRAILLE AUTOMOBILE Locale Oxy",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOFAS",
+    "designation": "FERRAILLE RETOUR ACIERIE Oxy",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOFASL",
+    "designation": "FERRAILLE RET ACIERIE Locale Oxycoupée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPOFLS",
+    "designation": "FERRAILLE RETOUR LAMINOIRS",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPBAS",
+    "designation": "RETOUR BILLETTE ACIERIE Préparée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPBIACH",
+    "designation": "FERRAILLE BILLETTE PREPAREE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE1I",
+    "designation": "FERRAILLE LEGERE (HMS2) Préparée Imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE1L",
+    "designation": "FERRAILLE LEGERE (HMS2) Préparée Loc",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE1LC",
+    "designation": "FERRAILLE LEG (HMS2) L PREPARE COMPACTE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE1PL",
+    "designation": "FERRAILLE LEGERE HMS2 COMPACTE PREPARE L",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE2I",
+    "designation": "FERRAILLE CHUTES NEUVES Préparée Imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE2L",
+    "designation": "FERRAILLE CHUTES NEUVES (NS1) Préparée L",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE314I",
+    "designation": "FERRAILLE FERROVIAIRE (FS1) Préparée Imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE314L",
+    "designation": "FERRAILLE FERROVIAIRE (FS1) Loc",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE3BL",
+    "designation": "FERRAILLE MAS (HMS1) BO PREPARE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE3BLC",
+    "designation": "FERRAILLE MAS (HMS1) BO PREPARE COMPACTE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE3CCL",
+    "designation": "FERRAILLE MAS 100% L PREPARE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE3CCLC",
+    "designation": "FERRAILLE MAS 100% L PREPARE COMPACTE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE3CR",
+    "designation": "FERRAILLE E3 Préparée Criblée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE3I",
+    "designation": "FERRAILLE MASSIVE (HMS1) Préparée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE3L",
+    "designation": "FERRAILLE MELANGEE Zone Prép",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE3LAR",
+    "designation": "FERRAILLE MELANGEE Zone Prép",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE3LC",
+    "designation": "FERRAILLE MAS (HMS1) L PREPARE COMPACTE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE40I",
+    "designation": "FERRAILLE BROYEE (E40) Pr#par#e Imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE46T",
+    "designation": "FERRAILLE INCIN. TROMALISEE (E46T) PREPA",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE46TI",
+    "designation": "FERRAILLE INCIN. TROMALISEE (E46T) PREPA",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE5ML",
+    "designation": "FERRAILLE TOURNURE Préparée Loc",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE6",
+    "designation": "CHUTES NEUVES MINCES COMPRIMEES préparée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE61I",
+    "designation": "FERRAILLE ETAMEE préparée imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE61L",
+    "designation": "FERRAILLE ETAMEE préparée Loc",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE61LC",
+    "designation": "FERRAILLE ETAMEE L PREPARE COMPACTE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE653",
+    "designation": "FERRAILLE AUTOMOBILE préparée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE653I",
+    "designation": "FERRAILLE AUTOMOBILE Préparée Imp",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE653L",
+    "designation": "FERRAILLE AUTOMOBILE préparée Loc",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPE653LC",
+    "designation": "FERRAILLE AUTO L PREPARE COMPACTE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPFAS",
+    "designation": "FERRAILLE TORTAS Préparée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPFASL",
+    "designation": "FERRAILLE TORTAS Préparée Loc",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPFLS",
+    "designation": "FERRAILLE RETOURS LAMINOIRE préparée",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPHBII",
+    "designation": "HBII",
+    "division": "MS70"
+  },
+  {
+    "code": "MPPSTERIL",
+    "designation": "FERRAILLE STERILE DE PREPARATION",
+    "division": "MS70"
+  },
+  {
+    "code": "MPRE3",
+    "designation": "FERRAILLE NON FERREUX CRIBLEE",
+    "division": "MS70"
+  },
+  {
+    "code": "MPSE3",
+    "designation": "FERRAILLE MASSIVE (HMS1) STATION CIS",
+    "division": "MS70"
+  }
+]
